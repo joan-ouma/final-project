@@ -1,0 +1,107 @@
+[
+  {
+    "id": "power-bowl",
+    "name": "Plant Power Bowl",
+    "cuisine": "Mediterranean",
+    "costPerServing": 3.2,
+    "macros": {
+      "calories": 520,
+      "protein": 26,
+      "carbs": 60,
+      "fat": 18,
+      "fiber": 14
+    },
+    "allergens": ["nuts"],
+    "ingredients": ["quinoa", "chickpeas", "spinach", "pepitas", "olive oil"],
+    "tags": ["vegan", "gluten-free"],
+    "micros": {
+      "iron": 35,
+      "vitaminC": 90,
+      "folate": 70
+    }
+  },
+  {
+    "id": "budget-ramen",
+    "name": "Budget Boost Ramen",
+    "cuisine": "East Asian",
+    "costPerServing": 1.4,
+    "macros": {
+      "calories": 430,
+      "protein": 18,
+      "carbs": 58,
+      "fat": 12,
+      "fiber": 6
+    },
+    "allergens": ["soy", "gluten"],
+    "ingredients": ["whole-wheat ramen", "edamame", "egg", "bok choy"],
+    "tags": ["quick", "comfort"],
+    "micros": {
+      "vitaminA": 120,
+      "calcium": 20,
+      "magnesium": 15
+    }
+  },
+  {
+    "id": "sunrise-omelette",
+    "name": "Sunrise Micro Omelette",
+    "cuisine": "Global",
+    "costPerServing": 2.1,
+    "macros": {
+      "calories": 380,
+      "protein": 24,
+      "carbs": 18,
+      "fat": 24,
+      "fiber": 4
+    },
+    "allergens": ["eggs", "dairy"],
+    "ingredients": ["eggs", "kale", "sweet potato", "feta"],
+    "tags": ["breakfast", "high-protein"],
+    "micros": {
+      "vitaminD": 40,
+      "choline": 60,
+      "vitaminK": 45
+    }
+  },
+  {
+    "id": "lentil-chili",
+    "name": "2050 Lentil Chili",
+    "cuisine": "Latin",
+    "costPerServing": 1.9,
+    "macros": {
+      "calories": 480,
+      "protein": 28,
+      "carbs": 68,
+      "fat": 10,
+      "fiber": 22
+    },
+    "allergens": [],
+    "ingredients": ["lentils", "kidney beans", "tomatoes", "cocoa"],
+    "tags": ["meal-prep", "high-fiber"],
+    "micros": {
+      "potassium": 40,
+      "iron": 50,
+      "vitaminB6": 35
+    }
+  },
+  {
+    "id": "herb-salmon",
+    "name": "Glow-Up Herb Salmon",
+    "cuisine": "Nordic",
+    "costPerServing": 4.5,
+    "macros": {
+      "calories": 560,
+      "protein": 32,
+      "carbs": 34,
+      "fat": 28,
+      "fiber": 8
+    },
+    "allergens": ["fish"],
+    "ingredients": ["salmon", "barley", "dill", "yogurt"],
+    "tags": ["omega-3", "glucose-friendly"],
+    "micros": {
+      "omega3": 90,
+      "selenium": 65,
+      "vitaminB12": 80
+    }
+  }
+]

@@ -1,0 +1,16 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5001";
+
+export const fetchRecommendations = async payload => {
+  const response = await fetch(`${API_BASE_URL}/api/recommendations`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}));
+    throw new Error(data.message || "Unable to reach NutriSense API");
+  }
+
+  return response.json();
+};
