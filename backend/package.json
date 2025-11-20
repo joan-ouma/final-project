@@ -1,0 +1,33 @@
+{
+  "name": "nutrisense-backend",
+  "version": "1.0.0",
+  "description": "AI-powered affordable meal and nutrition recommendation API for the MERN NutriSense application.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [
+    "nutrition",
+    "recipes",
+    "ai",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "joi": "^17.13.3",
+    "mongoose": "^8.7.0",
+    "node-cache": "^5.1.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.4",
+    "supertest": "^6.3.4"
+  }
+}
